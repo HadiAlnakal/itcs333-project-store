@@ -2,19 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - Campus Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    input, button { padding: 8px; margin: 4px; }
+    #error-banner { display: none; background: #fdecea; padding: 8px; }
+    #cart-message { padding: 8px; }
+  </style>
 </head>
 <body>
   <h1>My Cart</h1>
-  <div id="error-banner" style="display:none;background:#fdd;padding:8px;"></div>
+  <nav>
+    <a href="../catalog/index.html">Products</a> |
+    <a href="../auth/index.html">Account / Log in</a> |
+    <a href="../orders/index.html">Orders</a>
+  </nav>
+  <div id="error-banner" role="alert"></div>
+  <p id="cart-message" role="status"></p>
   <table border="1" cellpadding="6">
-    <thead>
-      <tr><th>Product</th><th>Price</th><th>Qty</th><th>Subtotal</th><th></th></tr>
-    </thead>
+    <thead><tr><th>Product</th><th>Price</th><th>Qty</th><th>Subtotal</th><th></th></tr></thead>
     <tbody id="cart-body"></tbody>
   </table>
   <p><strong>Total: $<span id="cart-total">0.00</span></strong></p>
-
+  <button type="button" id="checkout-button">Checkout</button>
   <script src="../app.js"></script>
   <script src="cart.js"></script>
 </body>
