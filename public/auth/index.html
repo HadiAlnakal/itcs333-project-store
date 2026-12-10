@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account - Campus Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; max-width: 700px; }
+    input, button { padding: 8px; margin: 4px; }
+    section { border: 1px solid #ccc; padding: 12px; margin: 12px 0; }
+    #error-banner { display: none; padding: 10px; background: #fdecea; }
+    #message { padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Campus Marketplace - Account</h1>
+  <nav>
+    <a href="../catalog/index.html">Products</a> |
+    <a href="../cart/index.html">Cart</a> |
+    <a href="../orders/index.html">Orders</a>
+  </nav>
+  <div id="error-banner" role="alert"></div>
+  <p id="message" role="status"></p>
+  <section>
+    <h2>Register</h2>
+    <form id="register-form">
+      <input id="register-username" type="text" placeholder="Username" required maxlength="50">
+      <input id="register-password" type="password" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+  <section>
+    <h2>Log in</h2>
+    <form id="login-form">
+      <input id="login-username" type="text" placeholder="Username" required>
+      <input id="login-password" type="password" placeholder="Password" required>
+      <button type="submit">Log in</button>
+    </form>
+    <p id="session-info">Not logged in.</p>
+    <button type="button" id="logout-button">Log out</button>
+  </section>
+  <script src="../app.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
