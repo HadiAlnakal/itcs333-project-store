@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders - Campus Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    li { padding: 6px; }
+    #error-banner { display: none; padding: 10px; background: #fdecea; }
+    #order-details { border: 1px solid #ccc; padding: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Order History</h1>
+  <nav>
+    <a href="../catalog/index.html">Products</a> |
+    <a href="../cart/index.html">Cart</a> |
+    <a href="../auth/index.html">Account / Log in</a>
+  </nav>
+  <div id="error-banner" role="alert"></div>
+  <p id="orders-message" role="status"></p>
+  <ul id="orders-list"></ul>
+  <h2>Order Details</h2>
+  <div id="order-details">Select an order to view details.</div>
+  <script src="../app.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>
