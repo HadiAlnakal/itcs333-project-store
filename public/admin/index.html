@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Campus Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    table { border-collapse: collapse; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; }
+    form { border: 1px solid #ccc; padding: 12px; margin-bottom: 20px; }
+    label { display: block; margin-bottom: 8px; }
+    #error-banner { display: none; padding: 10px; background: #fdecea; }
+  </style>
+</head>
+<body>
+  <h1>Admin</h1>
+  <nav>
+    <a href="../catalog/index.html">Products</a> |
+    <a href="../cart/index.html">Cart</a> |
+    <a href="../orders/index.html">Orders</a> |
+    <a href="../auth/index.html">Account / Log in</a>
+  </nav>
+  <div id="error-banner" role="alert"></div>
+  <p id="admin-message" role="status"></p>
+
+  <div id="admin-area">
+    <h2 id="form-title">Add product</h2>
+    <form id="product-form">
+      <label>Name <input type="text" id="name" required></label>
+      <label>Category <select id="category"></select></label>
+      <label>Price <input type="number" id="price" step="0.01" min="0" required></label>
+      <label>Stock <input type="number" id="stock" min="0" value="0"></label>
+      <button type="submit" id="save-button">Add product</button>
+      <button type="button" id="cancel-button">Cancel</button>
+    </form>
+
+    <h2>Products</h2>
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Name</th><th>Price</th><th>Stock</th><th></th></tr>
+      </thead>
+      <tbody id="product-rows"></tbody>
+    </table>
+
+    <h2>Sales report</h2>
+    <table>
+      <thead>
+        <tr><th>Order</th><th>User</th><th>Total</th><th>Date</th></tr>
+      </thead>
+      <tbody id="sales-rows"></tbody>
+    </table>
+    <p id="revenue"></p>
+  </div>
+
+  <script src="../app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
