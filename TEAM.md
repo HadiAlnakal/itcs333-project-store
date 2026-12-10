@@ -3,7 +3,7 @@
 ## Members & module allocation
 | Student ID | Name | Module(s) owned |
 |---|---|---|
-| 202403166 | Hadi Abdulshaheed Abdulkarim Ali Alnakal | m2_catalog |
+| 202403166 | Hadi Abdulshaheed Abdulkarim Alnakal | m2_catalog |
 | 202409296 | Ahmed Hasan Ali Hasan | m3_cart |
 | 202209989 | Hussain Ali Abdulla Malalla | m1_auth, m4_orders |
 
