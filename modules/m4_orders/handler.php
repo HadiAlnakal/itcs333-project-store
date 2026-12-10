@@ -10,8 +10,6 @@ declare(strict_types=1);
 
 $rest = $GLOBALS['__route']['rest'] ?? '';
 
-<?php
-declare(strict_types=1);
 
 /**
  * m4_orders handler — Campus Marketplace checkout & order history.
